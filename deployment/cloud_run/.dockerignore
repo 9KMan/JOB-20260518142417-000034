@@ -1,0 +1,26 @@
+# Docker ignore for Cloud Run
+
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+.pytest_cache
+.coverage
+htmlcov
+.tox
+.env
+.venv
+env/
+venv/
+.git
+.gitignore
+.DS_Store
+*.md
+tests/
+*.log
